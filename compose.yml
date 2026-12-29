@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    ports:
+      - "4567:4567"   # porta da máquina:porta do container
+    volumes:
+      - ./app.rb:/app/app.rb       # edite o código sem rebuild (reinicie o container)
+      - ./views:/app/views         # mudanças no ERB aparecem ao recarregar a página
